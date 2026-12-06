@@ -62,7 +62,7 @@
 
 <ModeWatcher />
 
-<div class="flex min-h-screen flex-col bg-background text-foreground antialiased">
+<div class="flex min-h-svh flex-col bg-background text-foreground antialiased">
 	{#if data.user}
 		<header
 			class="sticky top-0 z-40 w-full border-b border-border bg-card transition-all duration-200"
