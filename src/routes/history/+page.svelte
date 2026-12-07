@@ -109,8 +109,9 @@
 						<div class="flex flex-wrap items-center gap-3 text-xs text-muted-foreground">
 							<span class="flex items-center gap-1">
 								<Calendar class="size-3 text-muted-foreground" />
-								<span class="text-xs tabular-nums">{new Date(item.createdAt).toLocaleString()}</span
-								>
+								<span class="text-xs tabular-nums">
+									{new Date(item.createdAt).toLocaleString()}
+								</span>
 							</span>
 							<span
 								class="rounded border border-border bg-card px-1.5 py-0.5 font-mono text-[9px] lowercase"

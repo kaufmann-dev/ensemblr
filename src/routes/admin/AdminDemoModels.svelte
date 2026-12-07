@@ -404,12 +404,12 @@
 					<Table.Root>
 						<Table.Header class="hover:bg-transparent">
 							<Table.Row class="border-border hover:bg-transparent">
-								<Table.Head class="w-[35%] py-3 text-xs font-bold tracking-tight text-foreground"
-									>Provider</Table.Head
-								>
-								<Table.Head class="w-[65%] py-3 text-xs font-bold tracking-tight text-foreground"
-									>Model</Table.Head
-								>
+								<Table.Head class="w-[35%] py-3 text-xs font-bold tracking-tight text-foreground">
+									Provider
+								</Table.Head>
+								<Table.Head class="w-[65%] py-3 text-xs font-bold tracking-tight text-foreground">
+									Model
+								</Table.Head>
 							</Table.Row>
 						</Table.Header>
 						<Table.Body>
@@ -428,9 +428,9 @@
 												/>
 											</div>
 											<div class="flex min-w-0 flex-col">
-												<strong class="truncate text-xs font-bold tracking-tight text-foreground"
-													>{row.providerName}</strong
-												>
+												<strong class="truncate text-xs font-bold tracking-tight text-foreground">
+													{row.providerName}
+												</strong>
 												<span class="mt-0.5 text-xs font-bold">
 													{#if row.providerEnabled}
 														<span class="text-emerald-500">Active</span>
@@ -476,8 +476,9 @@
 												</div>
 												<span
 													class="ml-2 hidden shrink-0 font-mono text-[9px] text-muted-foreground/60 sm:inline"
-													>{row.modelId}</span
 												>
+													{row.modelId}
+												</span>
 											</div>
 										</label>
 									</Table.Cell>

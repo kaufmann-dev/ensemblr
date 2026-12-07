@@ -250,9 +250,9 @@
 					<ShieldCheck class="size-4 text-foreground" />
 					<div>
 						<CardTitle class="text-sm font-bold tracking-tight">Synthesized output</CardTitle>
-						<CardDescription class="mt-0.5 text-xs text-muted-foreground"
-							>Final synthesized response</CardDescription
-						>
+						<CardDescription class="mt-0.5 text-xs text-muted-foreground">
+							Final synthesized response
+						</CardDescription>
 					</div>
 				</div>
 				{#if generation.finalOutput || generation.error}

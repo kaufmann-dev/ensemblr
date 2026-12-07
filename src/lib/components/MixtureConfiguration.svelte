@@ -126,9 +126,9 @@
 						<div class="space-y-1.5">
 							<div class="flex items-center gap-1.5">
 								<Cpu class="size-3.5 text-muted-foreground" />
-								<Label for={worker.id}
-									>Worker model {index + 1}{index > 1 ? ' (optional)' : ''}</Label
-								>
+								<Label for={worker.id}>
+									Worker model {index + 1}{index > 1 ? ' (optional)' : ''}
+								</Label>
 							</div>
 							<Select.Root type="single" bind:value={worker.value} disabled={running}>
 								<Select.Trigger id={worker.id} class="text-xs">
